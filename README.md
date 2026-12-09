@@ -16,8 +16,8 @@
 ![Express](https://img.shields.io/badge/Express-backend-lightgrey)
 ![SQLite](https://img.shields.io/badge/SQLite-database-blue)
 
-**8 проектов. 8 направлений. 8 разных визуальных стилей.**  
-**8 projects. 8 fields. 8 distinct visual styles.**
+**9 проектов. 9 направлений. 9 разных визуальных стилей.**  
+**9 projects. 9 fields. 9 distinct visual styles.**
 
 </div>
 
@@ -27,15 +27,15 @@
 
 **Русский**
 
-**Web Works** — коллекция из восьми веб-проектов для разных сфер: стоматология, автосервис, премиальный автомобильный шоурум, суши-ресторан, слот-игра, SaaS-концепт бизнес-аналитики, сайт ресторана русской кухни и самостоятельная CRM-система.
+**Web Works** — коллекция из девяти веб-проектов для разных сфер: стоматология, автосервис, премиальный автомобильный шоурум, суши-ресторан, слот-игра, SaaS-концепт бизнес-аналитики, сайт ресторана русской кухни, самостоятельная CRM-система и сайт барбершопа.
 
-У каждого проекта собственная визуальная система и набор функций. В репозитории есть светлый минималистичный сайт клиники, брутальный сайт автосервиса, премиальный тёмный шоурум **VELOCITY**, интерактивный каталог суши с корзиной и демо-админкой, слот-игра с балансом и историей вращений, премиальный тёмный **PULSE** — концепт платформы бизнес-аналитики с интерактивным дашбордом и анимациями, **ГОРШОЧЕК** — сайт ресторана русской кухни с backend и SQLite — и **NexoraCRM**, самостоятельная full-stack CRM-платформа для клиентов, сделок, задач, аналитики и командной работы.
+У каждого проекта собственная визуальная система и набор функций. В репозитории есть светлый минималистичный сайт клиники, брутальный сайт автосервиса, премиальный тёмный шоурум **VELOCITY**, интерактивный каталог суши с корзиной и демо-админкой, слот-игра с балансом и историей вращений, премиальный тёмный **PULSE** — концепт платформы бизнес-аналитики с интерактивным дашбордом и анимациями, **ГОРШОЧЕК** — сайт ресторана русской кухни с backend и SQLite, **NexoraCRM** — самостоятельная full-stack CRM-платформа для клиентов, сделок, задач, аналитики и командной работы — и **MR.BARBER**, сайт барбершопа с онлайн-записью, расписанием мастеров и админ-панелью.
 
 **English**
 
-**Web Works** is a collection of eight web projects for different industries: a dental clinic, an auto service, a premium automotive showroom, a sushi restaurant, a slot game, a business intelligence SaaS concept, a Russian cuisine restaurant website, and an independent CRM platform.
+**Web Works** is a collection of nine web projects for different industries: a dental clinic, an auto service, a premium automotive showroom, a sushi restaurant, a slot game, a business intelligence SaaS concept, a Russian cuisine restaurant website, an independent CRM platform, and a barbershop website.
 
-Each project has its own visual style and feature set. The repository includes a light minimalist clinic website, a bold auto service website, the premium dark **VELOCITY** showroom, an interactive sushi menu with a cart and demo admin panel, a slot game with balance and spin history, **PULSE**, a premium dark business intelligence SaaS concept with an interactive dashboard and motion effects, **ГОРШОЧЕК**, a Russian cuisine restaurant website with a SQLite-backed menu and admin panel, and **NexoraCRM**, an independent full-stack CRM platform for contacts, deals, tasks, analytics, and team management.
+Each project has its own visual style and feature set. The repository includes a light minimalist clinic website, a bold auto service website, the premium dark **VELOCITY** showroom, an interactive sushi menu with a cart and demo admin panel, a slot game with balance and spin history, **PULSE**, a premium dark business intelligence SaaS concept with an interactive dashboard and motion effects, **ГОРШОЧЕК**, a Russian cuisine restaurant website with a SQLite-backed menu and admin panel, **NexoraCRM**, an independent full-stack CRM platform for contacts, deals, tasks, analytics, and team management, and **MR.BARBER**, a barbershop website with online booking, barber schedules, and an admin panel.
 
 ---
 
@@ -50,9 +50,9 @@ Each project has its own visual style and feature set. The repository includes a
 | ![Casino Slots preview](screenshots/slots-preview.png) | ![Velocity preview](screenshots/velocity-preview.png) | ![PULSE preview](screenshots/pulse-preview.png) |
 
 
-| 🍛 Gorshochek | ✦ NexoraCRM |
-|---|---|
-| ![Gorshochek preview](screenshots/gorshochek-preview.png) | ![NexoraCRM preview](screenshots/nexoracrm-preview.png) |
+| 🍛 Gorshochek | ✦ NexoraCRM | 💈 MR.BARBER |
+|---|---|---|
+| ![Gorshochek preview](screenshots/gorshochek-preview.png) | ![NexoraCRM preview](screenshots/nexoracrm-preview.png) | ![MR.BARBER preview](screenshots/mrbarber-preview.png) |
 
 ---
 
@@ -233,6 +233,35 @@ Each project has its own visual style and feature set. The repository includes a
 
 ---
 
+### 💈 9. MR.BARBER — Сайт барбершопа • Barbershop Website
+
+**MR.BARBER** — русскоязычный сайт барбершопа с выразительным индустриальным стилем, прайсом в рублях, онлайн-записью, расписанием мастеров и отдельной административной панелью. Проект использует backend на Node.js и хранит услуги, мастеров, записи и настройки в SQLite.
+
+*MR.BARBER is a Russian-language barbershop website with an industrial visual identity, prices in rubles, online booking, barber schedules, and a dedicated admin panel. It uses a Node.js backend and stores services, barbers, bookings, and settings in SQLite.*
+
+| 🇷🇺 Русский | 🇬🇧 English |
+|---|---|
+| 💈 Дизайн барбершопа с адаптивной мобильной версией | 💈 Barbershop visual identity with a responsive mobile layout |
+| 💰 Услуги, стоимость в рублях и длительность процедур | 💰 Services, prices in RUB, and service durations |
+| ✂️ Профили мастеров с описаниями и фотографиями | ✂️ Barber profiles with descriptions and photos |
+| 📅 Онлайн-запись с выбором услуги, мастера, даты и свободного времени | 📅 Online booking with service, barber, date, and available time selection |
+| ⏱️ Серверная проверка пересечений записей с учётом длительности услуги | ⏱️ Server-side booking conflict checks that account for service duration |
+| 🗂️ Админ-панель для управления записями и их статусами | 🗂️ Admin panel for managing bookings and their statuses |
+| 🛠️ Добавление, редактирование, скрытие и восстановление услуг и мастеров | 🛠️ Create, edit, hide, and restore services and barbers |
+| 🗄️ SQLite через WebAssembly (`sql.js`) с сохранением данных на диск | 🗄️ WebAssembly-powered SQLite (`sql.js`) with persistent local storage |
+| 🗺️ Интеграция с Яндекс Картами через JavaScript API 2.1 | 🗺️ Yandex Maps integration via JavaScript API 2.1 |
+| ⭐ Ссылка на карточку организации и отзывы в Яндекс Картах | ⭐ Link to the business profile and reviews in Yandex Maps |
+| 🔐 Авторизация администратора, bcrypt-хеширование и HttpOnly-сессия | 🔐 Admin authentication, bcrypt password hashing, and HttpOnly sessions |
+| ♿ Клавиатурный фокус и поддержка `prefers-reduced-motion` | ♿ Keyboard focus states and `prefers-reduced-motion` support |
+
+> **Важно • Important:** цены, имена мастеров и услуги в базе — демонстрационные примеры. Перед публикацией замени их на реальные данные и укажи действующие контакты, адрес и координаты в админ-панели. Для Яндекс Карт нужен собственный `YANDEX_MAPS_API_KEY`. Онлайн-оплата, SMS/e-mail-уведомления и загрузка фотографий на сервер пока не подключены.
+>
+> Prices, barber names, and services in the database are demo examples. Replace them with real business data and configure the actual contact details, address, and coordinates in the admin panel before publishing. Yandex Maps requires your own `YANDEX_MAPS_API_KEY`. Online payments, SMS/e-mail notifications, and server-side photo uploads are not included yet.
+
+**Папка проекта • Project folder:** [`mrbarber/`](mrbarber/) · [README проекта](mrbarber/README.md)
+
+---
+
 ## 🛠️ Технологии • Tech Stack
 
 | Технология • Technology | Использование • Purpose |
@@ -240,9 +269,9 @@ Each project has its own visual style and feature set. The repository includes a
 | **HTML5 / CSS3 / JavaScript (ES6+)** | Структура, адаптивный дизайн, анимации и интерактивность • Structure, responsive styling, motion, and interactivity |
 | **React 19 + TypeScript** | Компонентный интерфейс и типизация NexoraCRM • Component UI and type safety for NexoraCRM |
 | **Vite 8** | Dev-сервер и production-сборка NexoraCRM • Development server and production build for NexoraCRM |
-| **Node.js 22.12+** | Серверная среда для ГОРШОЧКА и NexoraCRM • Server runtime for GORSHOCHEK and NexoraCRM |
+| **Node.js 22+** | Серверная среда для ГОРШОЧКА, NexoraCRM и MR.BARBER • Server runtime for GORSHOCHEK, NexoraCRM, and MR.BARBER |
 | **Express 5** | REST API и production HTTP-сервер для full-stack-проектов • REST API and production HTTP server for full-stack apps |
-| **SQLite (`better-sqlite3` / `sql.js`)** | `better-sqlite3` для ГОРШОЧКА; SQLite через WebAssembly (`sql.js`) для NexoraCRM • `better-sqlite3` for GORSHOCHEK; WebAssembly SQLite (`sql.js`) for NexoraCRM |
+| **SQLite (`better-sqlite3` / `sql.js`)** | `better-sqlite3` для ГОРШОЧКА; SQLite через WebAssembly (`sql.js`) для NexoraCRM и MR.BARBER • `better-sqlite3` for GORSHOCHEK; WebAssembly SQLite (`sql.js`) for NexoraCRM and MR.BARBER |
 | **`bcryptjs` + HttpOnly cookies** | Хеширование паролей и авторизованные сессии • Password hashing and authenticated sessions |
 | **Helmet** | Заголовки безопасности для Express • Express security headers |
 | **`dotenv`** | Конфигурация backend через `.env` • Backend configuration through `.env` |
@@ -250,9 +279,9 @@ Each project has its own visual style and feature set. The repository includes a
 | **Lucide React / Font Awesome / Google Fonts** | Иконки и веб-шрифты в проектах, где подключены • Icons and web fonts where included |
 | **Yandex Maps API 2.1** | Интерактивные карты и виджет отзывов там, где настроены • Interactive maps and reviews widget where configured |
 
-Шесть проектов — статические сайты на HTML, CSS и JavaScript: их можно открыть напрямую или через Live Server. **ГОРШОЧЕК** и **NexoraCRM** — отдельные full-stack-приложения: им нужны Node.js, установка npm-зависимостей и запуск backend-сервера. NexoraCRM дополнительно использует Vite для frontend в режиме разработки.
+Шесть проектов — статические сайты на HTML, CSS и JavaScript: их можно открыть напрямую или через Live Server. **ГОРШОЧЕК**, **NexoraCRM** и **MR.BARBER** — отдельные full-stack-приложения: им нужны Node.js, установка npm-зависимостей и запуск backend-сервера. NexoraCRM дополнительно использует Vite для frontend в режиме разработки.
 
-Six projects are static HTML, CSS, and JavaScript websites and can be opened directly or through Live Server. **ГОРШОЧЕК** and **NexoraCRM** are separate full-stack applications that require Node.js, npm dependencies, and a backend server. NexoraCRM also uses Vite to serve its frontend during development.
+Six projects are static HTML, CSS, and JavaScript websites and can be opened directly or through Live Server. **ГОРШОЧЕК**, **NexoraCRM**, and **MR.BARBER** are separate full-stack applications that require Node.js, npm dependencies, and a backend server. NexoraCRM also uses Vite to serve its frontend during development.
 
 ---
 
@@ -266,7 +295,8 @@ Six projects are static HTML, CSS, and JavaScript websites and can be opened dir
 4. После запуска ГОРШОЧКА открой `http://localhost:3000`; админ-панель находится по адресу `http://localhost:3000/admin`.
 5. **NexoraCRM** также запускается отдельно: перейди в `nexoracrm/`, создай `.env` из `.env.example`, выполни `npm install` и `npm run dev`.
 6. Открой NexoraCRM по адресу `http://localhost:5173`; Express API работает на `http://localhost:3001`.
-7. Внешние карты, виджеты и веб-шрифты могут требовать подключения к интернету и собственных ключей/настроек.
+7. **MR.BARBER** запускается отдельно: перейди в `mrbarber/`, создай `.env` из `.env.example`, установи зависимости командой `npm install` и выполни `npm run dev`. Сайт будет доступен по `http://localhost:3000`, админ-панель — по `http://localhost:3000/admin`.
+8. Внешние карты, виджеты и веб-шрифты могут требовать подключения к интернету и собственных ключей/настроек.
 
 ### 🇬🇧 English
 
@@ -276,7 +306,8 @@ Six projects are static HTML, CSS, and JavaScript websites and can be opened dir
 4. Once GORSHOCHEK is running, open `http://localhost:3000`; the admin panel is at `http://localhost:3000/admin`.
 5. **NexoraCRM** also runs separately: enter `nexoracrm/`, create `.env` from `.env.example`, run `npm install`, and start it with `npm run dev`.
 6. Open NexoraCRM at `http://localhost:5173`; its Express API runs at `http://localhost:3001`.
-7. External maps, widgets, and web fonts may require an internet connection and your own keys/settings.
+7. **MR.BARBER** runs separately: enter `mrbarber/`, create `.env` from `.env.example`, install dependencies with `npm install`, and run `npm run dev`. The website is available at `http://localhost:3000`; the admin panel is at `http://localhost:3000/admin`.
+8. External maps, widgets, and web fonts may require an internet connection and your own keys/settings.
 
 ---
 
@@ -325,6 +356,26 @@ npm run dev
 
 On first launch, the app creates `data/gorshochek.sqlite`, sample dishes, and news. If `ADMIN_PASSWORD` is missing or left as the placeholder, a generated admin password is printed in the console. Save it. Admin credentials from `.env` are used only when the admin account is first created.
 
+#### MR.BARBER (Node.js + Express)
+
+Требуется **Node.js 22 или новее**. Команды выполняются из корня репозитория:
+
+Node.js **22 or newer** is required. Run these commands from the repository root:
+
+```powershell
+cd mrbarber
+Copy-Item .env.example .env
+npm install
+npm run dev
+```
+
+- Сайт • Website: `http://localhost:3000`
+- Админ-панель • Admin panel: `http://localhost:3000/admin`
+
+При первом запуске создаётся SQLite-база `data/mrbarber.sqlite`, демонстрационные услуги и мастера. Если `ADMIN_PASSWORD` в `.env` пустой, сервер сгенерирует пароль первого администратора и выведет его в консоль. Сохрани этот пароль. Для настройки карты укажи `YANDEX_MAPS_API_KEY`; адрес и координаты можно заполнить в админ-панели. По умолчанию MR.BARBER и ГОРШОЧЕК используют порт `3000`, поэтому запускай их по отдельности или укажи другой `PORT` в `.env`.
+
+On first launch, the app creates the SQLite database at `data/mrbarber.sqlite`, along with demo services and barbers. If `ADMIN_PASSWORD` is empty in `.env`, the server generates the first administrator password and prints it in the console. Save this password. To enable the map, set `YANDEX_MAPS_API_KEY`; the address and coordinates can be configured in the admin panel. MR.BARBER and GORSHOCHEK both use port `3000` by default, so run them separately or set a different `PORT` in `.env`.
+
 #### NexoraCRM (React + Express)
 
 Требуется **Node.js 22.12 или новее**. Команды выполняются из корня репозитория:
@@ -364,21 +415,21 @@ After the build, Express serves both the API and frontend at `http://localhost:3
 
 ## 🗺️ Настройка API-ключей • API Key Setup
 
-AutoMaster и SushiWok могут использовать **Yandex Maps API**, если интеграция настроена. В **ГОРШОЧКЕ** ключ JavaScript API задаётся через `YANDEX_MAPS_API_KEY` в `gorshochek/.env`; адрес и координаты ресторана редактируются в админ-панели. PULSE не требует внешних API-ключей.
+AutoMaster и SushiWok могут использовать **Yandex Maps API**, если интеграция настроена. В **ГОРШОЧКЕ** ключ JavaScript API задаётся через `YANDEX_MAPS_API_KEY` в `gorshochek/.env`; адрес и координаты ресторана редактируются в админ-панели. В **MR.BARBER** ключ указывается в `mrbarber/.env`, а адрес и координаты салона настраиваются в админ-панели. PULSE не требует внешних API-ключей.
 
-AutoMaster and SushiWok may use **Yandex Maps API** when the integration is configured. In **ГОРШОЧЕК**, the JavaScript API key is set through `YANDEX_MAPS_API_KEY` in `gorshochek/.env`; the restaurant address and coordinates are edited in the admin panel. PULSE does not require external API keys.
+AutoMaster and SushiWok may use **Yandex Maps API** when the integration is configured. In **ГОРШОЧЕК**, the JavaScript API key is set through `YANDEX_MAPS_API_KEY` in `gorshochek/.env`; the restaurant address and coordinates are edited in the admin panel. In **MR.BARBER**, the key is set in `mrbarber/.env`, while the shop address and coordinates are configured in its admin panel. PULSE does not require external API keys.
 
 1. Перейди на [Yandex Maps Developer](https://developer.tech.yandex.ru/) и получи ключ для JavaScript API 2.1.
-2. Добавь ключ в `gorshochek/.env` как `YANDEX_MAPS_API_KEY=...`.
-3. В админ-панели ГОРШОЧКА укажи реальный адрес и координаты широты/долготы.
+2. Добавь ключ в `gorshochek/.env` как `YANDEX_MAPS_API_KEY=...`. Для MR.BARBER добавь его в `mrbarber/.env` с тем же именем переменной.
+3. В админ-панели ГОРШОЧКА и MR.BARBER укажи реальные адреса и координаты широты/долготы.
 4. Ограничь ключ по HTTP Referer в кабинете Яндекса. Не публикуй `.env` и серверные секреты в репозитории.
-5. Для отзывов открой карточку организации в Яндекс Картах → «Поделиться» → «Виджет с отзывами», скопируй URL `src` из iframe и вставь его в поле виджета в настройках ресторана.
+5. Для отзывов ГОРШОЧКА открой карточку организации в Яндекс Картах → «Поделиться» → «Виджет с отзывами», скопируй URL `src` из iframe и вставь его в поле виджета в настройках ресторана. В MR.BARBER в настройках можно указать HTTPS-ссылку на карточку организации — сайт покажет ссылку на неё, но не подставляет вымышленные отзывы.
 
 1. Visit [Yandex Maps Developer](https://developer.tech.yandex.ru/) and obtain a JavaScript API 2.1 key.
-2. Add it to `gorshochek/.env` as `YANDEX_MAPS_API_KEY=...`.
-3. In the GORSHOCHEK admin panel, enter the real address and latitude/longitude coordinates.
+2. Add it to `gorshochek/.env` as `YANDEX_MAPS_API_KEY=...`. For MR.BARBER, add the same variable to `mrbarber/.env`.
+3. In the GORSHOCHEK and MR.BARBER admin panels, enter the real addresses and latitude/longitude coordinates.
 4. Restrict the key by HTTP Referer in the Yandex Developer Dashboard. Do not commit `.env` or server secrets.
-5. To display reviews, open the organization card in Yandex Maps → “Share” → “Reviews widget”, copy the iframe `src` URL, and paste it into the reviews-widget field in restaurant settings.
+5. For GORSHOCHEK reviews, open the organization card in Yandex Maps → “Share” → “Reviews widget”, copy the iframe `src` URL, and paste it into the reviews-widget field in restaurant settings. In MR.BARBER, add an HTTPS link to the business profile in its admin settings; the website links to that profile and does not fabricate review content.
 
 Пример подключения • Example integration:
 
@@ -442,6 +493,25 @@ web-works/
 │   │       ├── app.js
 │   │       └── admin.js
 │   └── data/                   # создаётся автоматически, SQLite
+├── mrbarber/                   # MR.BARBER — barbershop website
+│   ├── server.js
+│   ├── package.json
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── README.md
+│   ├── DESIGN.md
+│   ├── src/
+│   │   └── database.js
+│   ├── public/
+│   │   ├── index.html
+│   │   ├── admin.html
+│   │   ├── 404.html
+│   │   ├── styles.css
+│   │   ├── admin.css
+│   │   ├── app.js
+│   │   ├── admin.js
+│   │   └── favicon.svg
+│   └── data/                   # создаётся автоматически, SQLite через sql.js
 ├── nexoracrm/                  # NexoraCRM — independent CRM platform
 │   ├── index.html
 │   ├── package.json
@@ -466,7 +536,8 @@ web-works/
     ├── slots-preview.png
     ├── pulse-preview.png
     ├── gorshochek-preview.png
-    └── nexoracrm-preview.png
+    ├── nexoracrm-preview.png
+    └── mrbarber-preview.png
 ```
 
 ## 🎮 Casino Slots — Управление • Controls
@@ -504,10 +575,11 @@ If the current project version uses demo login credentials, the local demo acces
 - Демо-админка SushiWok и данные в `localStorage` работают на стороне браузера и не заменяют защищённый backend. Админ-панель ГОРШОЧКА и NexoraCRM используют серверную авторизацию и базы SQLite.
 - ГОРШОЧЕК пока не принимает онлайн-заказы, оплату и бронирования столиков; фотографии блюд и новостей задаются URL-адресами.
 - NexoraCRM — локальная портфолио-версия CRM. В ней пока нет интеграций с почтой, телефонией, платёжными сервисами и внешними календарями; UI для смены собственного пароля и управления профилем также не входит в текущую версию.
+- MR.BARBER использует демонстрационные услуги и данные мастеров до заполнения реальной информации. Онлайн-оплата, SMS/e-mail-уведомления и серверная загрузка фотографий не подключены; свободные слоты рассчитываются с шагом 30 минут в диапазоне 10:00–22:00.
 - Для крупной многопользовательской production-системы NexoraCRM рекомендуется перейти с SQLite на PostgreSQL и добавить миграции, резервное копирование и мониторинг.
 - Для реальной отправки заявок в проектах без backend требуется серверная часть или интеграция с сервисом форм.
 - Внешние API, карты и веб-шрифты в проектах, где они используются, могут требовать подключения к сети и действительных ключей. PULSE работает без внешних изображений, веб-шрифтов и сторонних JS/CSS-библиотек.
-- Для production-развёртывания ГОРШОЧКА настрой HTTPS, сильный `SESSION_SECRET`, ограничение ключа Яндекс Карт по домену и резервное копирование SQLite. Для NexoraCRM используй HTTPS, собственные секреты и пароль администратора, регулярные резервные копии базы и дополнительные меры против перебора паролей.
+- Для production-развёртывания ГОРШОЧКА и MR.BARBER настрой HTTPS, сильный секрет сессии, ограничение ключа Яндекс Карт по домену и резервное копирование SQLite. Для NexoraCRM используй HTTPS, собственные секреты и пароль администратора, регулярные резервные копии базы и дополнительные меры против перебора паролей.
 
 - These projects are intended to showcase frontend and full-stack skills.
 - VELOCITY inventory and prices may be demo data and do not represent a live dealership offer.
@@ -515,9 +587,10 @@ If the current project version uses demo login credentials, the local demo acces
 - GORSHOCHEK does not currently process online orders, payments, or table reservations; dish and news images are provided as URLs.
 - NexoraCRM is a local portfolio CRM version. Email, telephony, payment, and external calendar integrations are not included; the current version also has no UI for changing your own password or managing your profile.
 - For a larger multi-user production deployment, NexoraCRM should migrate from SQLite to PostgreSQL and add migrations, backups, and monitoring.
+- MR.BARBER uses demo services and barber data until real business information is configured. Online payments, SMS/e-mail notifications, and server-side photo uploads are not included; available slots are generated in 30-minute increments between 10:00 and 22:00.
 - Projects without a backend need a server component or form-service integration to submit real inquiries.
 - External APIs, maps, and web fonts may require an internet connection and valid keys in projects that use them. PULSE works without external images, web fonts, or third-party JS/CSS libraries.
-- Before deploying GORSHOCHEK to production, configure HTTPS, a strong `SESSION_SECRET`, domain restrictions for the Yandex Maps key, and SQLite backups. For NexoraCRM, use HTTPS, custom secrets and an administrator password, regular database backups, and additional brute-force protection.
+- Before deploying GORSHOCHEK or MR.BARBER to production, configure HTTPS, a strong session secret, domain restrictions for the Yandex Maps key, and SQLite backups. For NexoraCRM, use HTTPS, custom secrets and an administrator password, regular database backups, and additional brute-force protection.
 
 ---
 
