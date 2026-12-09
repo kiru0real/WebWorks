@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#171c19"/>
+  <path d="M39 7h8v50h-8z" fill="#f0f1ee"/>
+  <path d="M39 7h8v12H39zm0 24h8v12H39z" fill="#c3323e"/>
+  <path d="M39 19h8v12H39zm0 24h8v14H39z" fill="#587d83"/>
+  <path d="M8 21h26v7H8zm0 15h26v7H8z" fill="#f0f1ee"/>
+  <path d="M8 21h26v3H8zm0 15h26v3H8z" fill="#c3323e"/>
+  <text x="8" y="14" fill="#f0f1ee" font-family="Arial,sans-serif" font-size="8" font-weight="700">MR.</text>
+</svg>

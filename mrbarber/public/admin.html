@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c19">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Управление — MR.BARBER</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin.css">
+  <style>:focus-visible{outline:2px solid #c3323e;outline-offset:3px}</style>
+  <script defer src="/admin.js"></script>
+</head>
+<body class="admin-body">
+  <main class="login-screen" id="login-screen">
+    <a class="admin-brand" href="/"><span>MR.</span><i></i><b>BARBER</b></a>
+    <form class="login-form" id="login-form">
+      <h1>Вход в управление</h1>
+      <p>Панель администратора MR.BARBER</p>
+      <label>Логин<input name="username" autocomplete="username" value="admin" required></label>
+      <label>Пароль<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="admin-button admin-button-red" type="submit">Войти</button>
+      <div class="admin-message" id="login-message" role="status"></div>
+      <a class="back-to-site" href="/">← Вернуться на сайт</a>
+    </form>
+  </main>
+
+  <div class="admin-app" id="admin-app" hidden>
+    <aside class="admin-sidebar">
+      <a class="admin-brand" href="/"><span>MR.</span><i></i><b>BARBER</b></a>
+      <div class="sidebar-label">Управление</div>
+      <nav class="admin-nav" id="admin-nav">
+        <button class="active" type="button" data-page="overview"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="5"/><rect x="13" y="10" width="8" height="11"/><rect x="3" y="13" width="8" height="8"/></svg>Обзор</button>
+        <button type="button" data-page="bookings"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="1"/><path d="M8 2v4m8-4v4M4 9h16M8 13h3m-3 4h7"/></svg>Записи</button>
+        <button type="button" data-page="services"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8.2 8.2 12.6 12.6M8.2 15.8 20.8 3.2"/></svg>Услуги и цены</button>
+        <button type="button" data-page="barbers"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4 3.4-6 8-6s7.2 2 8 6"/></svg>Мастера</button>
+        <button type="button" data-page="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.5-2.4 1a8 8 0 0 0-2.5-1.4L13.7 3h-4l-.4 2.1a8 8 0 0 0-2.5 1.4l-2.4-1-2 3.5 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.5 2 3.5 2.4-1a8 8 0 0 0 2.5 1.4l.4 2.1h4l.4-2.1a8 8 0 0 0 2.5-1.4l2.4 1 2-3.5z"/></svg>Настройки</button>
+      </nav>
+      <div class="sidebar-bottom"><a href="/">Открыть сайт</a><span>Панель MR.BARBER</span></div>
+    </aside>
+
+    <section class="admin-workspace">
+      <header class="admin-topbar"><div><span class="admin-top-title">MR.BARBER</span><span class="admin-top-sub">Панель управления</span></div><div class="admin-user"><span id="admin-username">Администратор</span><button type="button" id="logout-button">Выйти</button></div></header>
+      <main class="admin-content">
+        <section class="admin-page active" id="page-overview">
+          <div class="page-heading"><div><h1>Обзор</h1><p>Сводка по работе барбершопа</p></div><span class="today-label" id="today-label"></span></div>
+          <div class="stat-row" id="overview-stats">
+            <div class="stat-block"><span>Записи сегодня</span><strong>—</strong></div>
+            <div class="stat-block"><span>Новые заявки</span><strong>—</strong></div>
+            <div class="stat-block"><span>Подтверждены</span><strong>—</strong></div>
+            <div class="stat-block"><span>Выручка выполненных</span><strong>—</strong></div>
+          </div>
+          <div class="table-panel"><div class="panel-heading"><div><h2>Последние записи</h2><p>Недавно созданные заявки клиентов</p></div><button class="admin-button admin-button-outline" type="button" data-go="bookings">Все записи</button></div><div class="table-scroll"><table><thead><tr><th>Клиент</th><th>Услуга</th><th>Мастер</th><th>Дата и время</th><th>Статус</th><th>Сумма</th></tr></thead><tbody id="recent-bookings"><tr><td colspan="6">Загрузка…</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="admin-page" id="page-bookings">
+          <div class="page-heading"><div><h1>Записи</h1><p>Заявки и расписание клиентов</p></div><select id="booking-status-filter" class="filter-select"><option value="all">Все статусы</option><option value="new">Новые</option><option value="confirmed">Подтверждены</option><option value="completed">Завершены</option><option value="cancelled">Отменены</option></select></div>
+          <div class="table-panel"><div class="table-scroll"><table><thead><tr><th>Клиент</th><th>Услуга</th><th>Мастер</th><th>Дата</th><th>Время</th><th>Телефон</th><th>Статус</th><th>Цена</th></tr></thead><tbody id="bookings-table"><tr><td colspan="8">Загрузка…</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="admin-page" id="page-services">
+          <div class="page-heading"><div><h1>Услуги и цены</h1><p>Управляй прайсом на сайте</p></div><button class="admin-button admin-button-red" id="add-service" type="button">＋ Добавить услугу</button></div>
+          <div class="table-panel"><div class="table-scroll"><table><thead><tr><th>Услуга</th><th>Категория</th><th>Время</th><th>Цена</th><th>Видимость</th><th></th></tr></thead><tbody id="services-table"><tr><td colspan="6">Загрузка…</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="admin-page" id="page-barbers">
+          <div class="page-heading"><div><h1>Мастера</h1><p>Команда, опыт и описания</p></div><button class="admin-button admin-button-red" id="add-barber" type="button">＋ Добавить мастера</button></div>
+          <div class="table-panel"><div class="table-scroll"><table><thead><tr><th>Имя</th><th>Должность</th><th>Опыт</th><th>Описание</th><th>Видимость</th><th></th></tr></thead><tbody id="barbers-table"><tr><td colspan="6">Загрузка…</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="admin-page" id="page-settings">
+          <div class="page-heading"><div><h1>Настройки</h1><p>Контакты, адрес и интеграции</p></div></div>
+          <div class="settings-layout">
+            <form class="settings-form" id="settings-form">
+              <h2>Информация о салоне</h2>
+              <label>Адрес<input name="address" maxlength="180" placeholder="Город, улица, дом"></label>
+              <label>Телефон<input name="phone" maxlength="40" placeholder="+7 (900) 000-00-00"></label>
+              <label>График работы<input name="hours" maxlength="100" placeholder="Ежедневно, 10:00–22:00"></label>
+              <div class="settings-pair"><label>Широта<input name="latitude" inputmode="decimal" placeholder="55.75"></label><label>Долгота<input name="longitude" inputmode="decimal" placeholder="37.61"></label></div>
+              <label>Ссылка на отзывы Яндекса<input name="reviewsUrl" type="url" maxlength="500" placeholder="https://yandex.ru/maps/org/..."></label>
+              <button class="admin-button admin-button-red" type="submit">Сохранить настройки</button>
+              <div class="admin-message" id="settings-message" role="status"></div>
+            </form>
+            <div class="integration-panel"><h2>Яндекс Карты</h2><p id="map-key-status">Проверяем настройки API…</p><p class="integration-note">Ключ хранится в файле <code>.env</code>. Он должен быть ограничен по HTTP Referer в кабинете Яндекса. Координаты и адрес редактируются здесь.</p><a href="https://developer.tech.yandex.ru/" target="_blank" rel="noopener">Кабинет разработчика Яндекса ↗</a></div>
+          </div>
+        </section>
+      </main>
+    </section>
+  </div>
+
+  <dialog class="edit-dialog" id="service-dialog"><form id="service-form"><div class="dialog-heading"><h2 id="service-dialog-title">Новая услуга</h2><button class="dialog-close" type="button" data-close-dialog="service-dialog" aria-label="Закрыть">×</button></div><input type="hidden" name="id"><label>Название<input name="name" required maxlength="100"></label><label>Описание<input name="description" maxlength="240"></label><div class="settings-pair"><label>Длительность, мин<input name="duration" type="number" min="10" max="300" required></label><label>Цена, ₽<input name="price" type="number" min="0" max="1000000" required></label></div><label>Категория<input name="category" value="Стрижки" maxlength="40"></label><div class="dialog-actions"><button class="admin-button admin-button-outline" type="button" data-close-dialog="service-dialog">Отмена</button><button class="admin-button admin-button-red" id="save-service" type="submit">Сохранить</button></div><div class="admin-message" id="service-message" role="status"></div></form></dialog>
+
+  <dialog class="edit-dialog" id="barber-dialog"><form id="barber-form"><div class="dialog-heading"><h2 id="barber-dialog-title">Новый мастер</h2><button class="dialog-close" type="button" data-close-dialog="barber-dialog" aria-label="Закрыть">×</button></div><input type="hidden" name="id"><label>Имя<input name="name" required maxlength="80"></label><label>Должность<input name="role" maxlength="80"></label><label>Опыт<input name="experience" maxlength="80" placeholder="5 лет опыта"></label><label>Описание<input name="bio" maxlength="240"></label><label>Ссылка на фото<input name="photoUrl" type="url" maxlength="500" placeholder="https://..."></label><div class="dialog-actions"><button class="admin-button admin-button-outline" type="button" data-close-dialog="barber-dialog">Отмена</button><button class="admin-button admin-button-red" type="submit">Сохранить</button></div><div class="admin-message" id="barber-message" role="status"></div></form></dialog>
+  <div class="admin-toast" id="admin-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
