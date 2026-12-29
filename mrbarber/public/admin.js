@@ -12,10 +12,12 @@ function escapeHtml(value = '') {
 }
 
 async function api(url, options = {}) {
+  const method = String(options.method || 'GET').toUpperCase();
+  const changesState = !['GET', 'HEAD', 'OPTIONS'].includes(method);
   const response = await fetch(url, {
     credentials: 'same-origin',
     ...options,
-    headers: { ...(options.body ? { 'Content-Type': 'application/json' } : {}), ...(options.headers || {}) }
+    headers: { ...(changesState || options.body ? { 'Content-Type': 'application/json' } : {}), ...(options.headers || {}) }
   });
   const data = response.status === 204 ? {} : await response.json();
   if (!response.ok) throw new Error(data.error || 'Не удалось выполнить запрос.');

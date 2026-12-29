@@ -314,3 +314,9 @@ button { cursor: pointer; }
   .work, .work-large { height: 310px; grid-column: auto; }
   .works-aside { grid-column: auto; }
 }
+
+/* 404 page — styles kept in the stylesheet so CSP can reject inline style blocks. */
+.not-found-page { min-height: 100vh; display: grid; place-items: center; padding: 30px; text-align: center; background: #151b1d; color: #f0f1ee; }
+.not-found-code { font: 600 clamp(80px, 18vw, 180px)/1 Oswald, sans-serif; color: #c3323e; }
+.not-found-title { font: 500 36px Oswald, sans-serif; }
+.not-found-copy { color: #aab4b5; }

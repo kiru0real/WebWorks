@@ -6,8 +6,9 @@ let db;
 let dbPath;
 
 function save() {
-  fs.mkdirSync(path.dirname(dbPath), { recursive: true });
-  fs.writeFileSync(dbPath, Buffer.from(db.export()));
+  fs.mkdirSync(path.dirname(dbPath), { recursive: true, mode: 0o700 });
+  fs.writeFileSync(dbPath, Buffer.from(db.export()), { mode: 0o600 });
+  try { fs.chmodSync(dbPath, 0o600); } catch { /* File ACLs are managed by the host OS on some platforms. */ }
 }
 
 function query(sql, params = []) {
@@ -40,9 +41,10 @@ async function initDatabase() {
   });
 
   dbPath = path.resolve(process.env.DB_FILE || './data/mrbarber.sqlite');
-  fs.mkdirSync(path.dirname(dbPath), { recursive: true });
+  fs.mkdirSync(path.dirname(dbPath), { recursive: true, mode: 0o700 });
 
   if (fs.existsSync(dbPath)) {
+    try { fs.chmodSync(dbPath, 0o600); } catch { /* Managed by host OS. */ }
     db = new SQL.Database(fs.readFileSync(dbPath));
   } else {
     db = new SQL.Database();
