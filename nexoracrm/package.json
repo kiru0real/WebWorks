@@ -7,10 +7,10 @@
   "scripts": {
     "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:client\"",
     "dev:server": "node --watch server/server.cjs",
-    "dev:client": "vite --host 0.0.0.0",
+    "dev:client": "vite",
     "build": "tsc --noEmit && vite build",
     "start": "node server/server.cjs",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
